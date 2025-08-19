@@ -1,0 +1,58 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+body {
+  background-color: rgb(9, 93, 121);
+  display: grid;
+  place-items: center;
+  height: 97vh;
+}
+
+h2 {
+  text-decoration-line: underline;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+input {
+  outline: none;
+  border: 1px solid black;
+  border-radius: 1rem;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 12px;
+  width: 100%;
+  min-width: 400px;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+input:focus {
+  border: 2px solid rgb(67, 99, 140);
+  border-radius: 1.25rem;
+  scale: 1.025;
+  background-color: rgb(144, 209, 253);
+}
+
+li {
+  background-color: white;
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 2;
+  border-radius: 0.7rem;
+  transition: transform 0.5s ease;
+}
+
+li:hover {
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
